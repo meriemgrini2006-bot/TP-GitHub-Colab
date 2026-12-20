@@ -1,7 +1,7 @@
 Git et GitHub
 
-Objectif du TP :
-Apprendre à utiliser Git et GitHub pour gérer les projets et suivre les modifications des fichiers.
-
-Ce que j'ai compris :
-Git permet de suivre les modifications et d'enregistrer les versions d'un projet. GitHub permet de stocker et partager les projets en ligne. Les commandes git add, git commit, git push et git pull permettent de gérer et synchroniser les fichiers.
+L'objectif de ce TP est de se familiariser
+avec Git et GitHub, d'apprendre à gérer les
+projets, suivre les modifications des fichiers,
+enregistrer les versions et partager le travail
+en ligne à l'aide des commandes Git.
